@@ -45,7 +45,7 @@ __It isn't a full fledged database.__ Its up to you how to structure your data. 
 
 ## Using the .NET API (Referencing the DLL)
 
-[[How to manage content with the DLL?]]
+[[How to manage content with the DLL]]
 
 ## Using the WebAPI
 
@@ -53,9 +53,9 @@ __It isn't a full fledged database.__ Its up to you how to structure your data. 
 
 [[How to POST content]]
 
-[[How release (or publish) a version content?]]
+[[How to release (or publish) a version content]]
 
-[[How to retrieve a list of versions for a content ID?]]
+[[How to retrieve a list of versions for a content ID]]
 
 [[How to GET a specific version of content]]
 
