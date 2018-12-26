@@ -49,9 +49,9 @@ __It isn't a full fledged database.__ Its up to you how to structure your data. 
 
 ## Using the WebAPI
 
-[[How to GET current released version of content?]]
+[[How to GET current released version of content]]
 
-[[How to POST content?]]
+[[How to POST content]]
 
 [[How release (or publish) a version content?]]
 
