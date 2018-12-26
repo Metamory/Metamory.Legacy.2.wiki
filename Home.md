@@ -25,7 +25,7 @@ To achieve this in a highly performant and scalable manner, the focus has been t
 
 Metamory itself has no focus on search, relations and foreign keys, authentication and authorisation. We think these are responsibilities of the system you are developing. Metamory is just the tool for handling the versions and history. 
 
-So, [[is Metamory a CMS (Content Management System)|is Metamory a CMS]]?
+So, [[is Metamory a CMS (Content Management System)|is Metamory a CMS?]]?
 
 ### Main Functionality
 
