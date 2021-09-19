@@ -11,7 +11,7 @@ Key features include
 
 ## What is Metamory?
 
-In the classical main-stream architecture the applications we design and build are stateful. This means that we always store a snapshot of the objects we deal with in our application in a data store. The snapshot represents the state of the object after the last modification. We continuously overwrite the previous state or snapshot with the newest version in the data store, since there at any one time can be only one version. In doing so, we lose the historical content of the older versions and also, there is no way of creating a draft for a future version either. For many kinds of data or content this might be more than sufficient since we are not really interested in what was before and how we did get to the point we currently are. VHS however will handle all the different versions of data or content, and tell you what is the current version at any point in time.
+In the classical main-stream architecture the applications we design and build are stateful. This means that we always store a snapshot of the objects we deal with in our application in a data store. The snapshot represents the state of the object after the last modification. We continuously overwrite the previous state or snapshot with the newest version in the data store, since there at any one time can be only one version. In doing so, we lose the historical content of the older versions and also, there is no way of creating a draft for a future version either. For many kinds of data or content this might be more than sufficient since we are not really interested in what was before and how we did get to the point we currently are. Metamory however will handle all the different versions of data or content, and tell you what is the current version at any point in time.
 
 ### Metamory's job is to manage different versions of data or content.
 
@@ -19,8 +19,8 @@ The idea is that while working with data or content, several different versions 
 
 To achieve this in a highly performant and scalable manner, the focus has been to keep a small set of functionality perform well and be easy to use:
 
-1. __Retrieve the current version.__ VHS knows which one is current, so you'll just need to know the key or name to the data.
-2. __Store content at a key.__ VHS will create a new version, still keeping older versions.
+1. __Retrieve the current version.__ Metamory knows which one is current, so you'll just need to know the key or name to the data.
+2. __Store content at a key.__ Metamory will create a new version, still keeping older versions.
 3. __Change the current version to another version.__
 
 Metamory itself has no focus on search, relations and foreign keys, authentication and authorisation. We think these are responsibilities of the system you are developing. Metamory is just the tool for handling the versions and history. 
